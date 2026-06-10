@@ -1,0 +1,16 @@
+food_name,category,min_age_months,diet_type,allergens,notes
+Rice cereal,grain,6,vegetarian,,Iron-fortified and smooth in texture
+Oatmeal,grain,6,vegetarian,,Prepare thin and soft
+Mashed banana,fruit,6,vegetarian,,Soft naturally sweet fruit
+Apple puree,fruit,6,vegetarian,,Cook and puree until smooth
+Mashed avocado,fruit,6,vegetarian,,Healthy fats and creamy texture
+Carrot puree,vegetable,6,vegetarian,,Steam and puree
+Sweet potato mash,vegetable,6,vegetarian,,Rich in vitamin A
+Moong dal puree,protein,7,vegetarian,,Cook until very soft
+Lentil soup,protein,8,vegetarian,,Thin consistency for early feeding
+Egg yolk mash,protein,8,both,egg,Introduce only after pediatric guidance if allergy risk exists
+Chicken puree,protein,8,non_vegetarian,,Cook thoroughly and puree
+Fish flakes,protein,10,non_vegetarian,fish,Use low-mercury fish and check allergy risk
+Plain yogurt,protein,9,vegetarian,dairy,Use unsweetened full-fat yogurt
+Soft paneer crumble,protein,10,vegetarian,dairy,Serve finely crumbled and soft
+Peas mash,vegetable,9,vegetarian,,Steam well and mash
